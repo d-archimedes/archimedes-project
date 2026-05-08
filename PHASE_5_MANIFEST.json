@@ -1,0 +1,26 @@
+{
+  "phase": 5,
+  "name": "Database Integration",
+  "status": "production-ready foundation",
+  "implemented": [
+    "PostgreSQL Prisma 7 schema and migration",
+    "Prisma client configured for generated output and PostgreSQL adapter",
+    "User, organization, project, project member, chat, calculation, file, document chunk, audit, standards reference, and user setting models",
+    "Project-based access control repository",
+    "Audit logging helper",
+    "Persisted chat sessions and messages",
+    "Persisted calculation history with assumptions, warnings, limitations, and review status",
+    "Project, dashboard, history, and audit API routes",
+    "Assistant page session persistence wiring",
+    "Calculator save-to-history wiring",
+    "Dashboard live database summary wiring",
+    "Phase 5/production environment templates aligned with runtime variable names",
+    ".env.production.example for database-required deployment mode"
+  ],
+  "not_included_until_later_phases": [
+    "Full email/password or SSO authentication, MFA, and password reset pages remain Phase 6",
+    "Object storage and file extraction pipeline remain Phase 7",
+    "Vector search retrieval UI remains Phase 7",
+    "Dashboard issue tracking beyond persisted counts remains later frontend/product work"
+  ]
+}
